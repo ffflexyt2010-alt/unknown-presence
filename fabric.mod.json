@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "unknown_presence",
+  "version": "${version}",
+  "name": "UNKNOWN PRESENCE",
+  "description": "Server-side supernatural horror events for MC BROS SMP.",
+  "authors": ["MC BROS"],
+  "license": "MIT",
+  "environment": "server",
+  "entrypoints": {
+    "main": ["com.mcbros.unknownpresence.UnknownPresence"]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
